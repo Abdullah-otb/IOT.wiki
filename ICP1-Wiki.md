@@ -23,7 +23,7 @@ Breadboard
 Circuit
 
 Pic
-https://github.com/sflcoder/IoT/blob/master/ICP-1/Document/20190823_124900.jpg
+https://github.com/Abdullah-otb/IOT/blob/master/ICP1/Document/20190823_124900.jpg
 
 Video
 Video
