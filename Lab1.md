@@ -80,7 +80,6 @@ Circuit Diagrams
 
 ![](https://github.com/Abdullah-otb/IOT/blob/master/Lab-1/Documentation/temp_chg_lcd.jpg)
 
-![](https://github.com/Abdullah-otb/IOT/blob/master/Lab-1/Documentation/temp_chg_lcd.jpg)
 
 ## Evaluation and Discussion:
 
