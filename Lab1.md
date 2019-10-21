@@ -4,10 +4,20 @@
 
 
 
-## Lesson Title: 
+## Lesson Title:
+ 
 Smart IOT Monitoring Station using Adafruit Visualization
 
- 
+## Github links:
+
+https://github.com/sflcoder/IoT
+
+https://github.com/M1K43L4/IoT-Robotics
+
+https://github.com/md56n/IoT
+
+https://github.com/Abdullah-otb/IOT
+
 ## Introduction:
 
 The goal for Lab 1 is to connect the Arduino to the io.adafruit.com website for visualization because we are not allowed to use the thingspeak website. We started by collecting the needed hardware to build the circuit. The very first thing and the most challenging part was to get the wifi module to work, we spent time on this due to the hardware compatibility issues but finally we were able to work this out. The idea is to collect the sensors data and push them to thingspeak cloud for storage, later, we want to use the adafruit visualization capability to visualize our data using adafruit dashboard.
