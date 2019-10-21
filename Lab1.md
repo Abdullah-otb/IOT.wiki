@@ -58,25 +58,35 @@ https://youtu.be/Kqu2jLuD5gQ
 Workflow Architecture and Methods:
 The diagram below illustrates lab-1 Architecture. 
 
+![](https://github.com/Abdullah-otb/IOT/blob/master/Lab-1/Documentation/lab%20archeticture.PNG)
 
 
-
-
-
-
-
-
-
-Lab-1 Circuit:
+## Circuit Diagram:
  
+![](https://github.com/Abdullah-otb/IOT/blob/master/Lab-1/Documentation/circuit1.jpg)
 
-module.  
+## Module:  
+
+![](https://github.com/Abdullah-otb/IOT/blob/master/Lab-1/Documentation/Screenshot%20(16).png)
+
 Once the module was working, we were able to upload data! We used a roundabout method to do this. First we sent the data to thingspeak, and using some python code, sent the data from thingspeak to adafruit.   
-*Circuit Diagrams    
-*Evaluation and Discussion: Most of the time spent was in trying to get our wifi module to work properly. Due to time constraints, we were not able work much on the MIT part. Our focus was on getting sensor data successfully uploaded to adafruit.
-*Conclusion: Overall, the assignment was a success. Some parts were incomplete, but this was partially due to some issues outside of our control. When the wifi module would randomly stop working, we would have to spend extra time just to get it to work again, costing us time we could have spent elsewhere.
+Circuit Diagrams   
 
+![](https://github.com/Abdullah-otb/IOT/blob/master/Lab-1/Documentation/Screenshot%20(17).png) 
 
+![](https://github.com/Abdullah-otb/IOT/blob/master/Lab-1/Documentation/temp.png)
 
+![](https://github.com/Abdullah-otb/IOT/blob/master/Lab-1/Documentation/temp_changed.png)
 
+![](https://github.com/Abdullah-otb/IOT/blob/master/Lab-1/Documentation/temp_chg_lcd.jpg)
+
+![](https://github.com/Abdullah-otb/IOT/blob/master/Lab-1/Documentation/temp_chg_lcd.jpg)
+
+## Evaluation and Discussion:
+
+ Most of the time spent was in trying to get our wifi module to work properly. Due to time constraints, we were not able work much on the MIT part. Our focus was on getting sensor data successfully uploaded to adafruit.
+
+## Conclusion: 
+
+Overall, the assignment was a success. Some parts were incomplete, but this was partially due to some issues outside of our control. When the wifi module would randomly stop working, we would have to spend extra time just to get it to work again, costing us time we could have spent elsewhere.
 Will upload various sensor data to the website so it can be displayed nicely. It is also to be displayed in the MIT inventor app, along with warning notifications whenever a sensor identifies dangerous data.
