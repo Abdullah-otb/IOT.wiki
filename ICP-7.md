@@ -9,7 +9,11 @@ Write a function that converts Celsius temperature to Fahrenheit.
 
 Connect the temperature converter node to openweathermap for current temperatures.
 ![](https://raw.githubusercontent.com/sflcoder/IoT/master/ICP-7/Documents/FlowDiagram.png)  
-Write a function to switch LED lights from green to yellow to red. 
+
+![](https://raw.githubusercontent.com/sflcoder/IoT/master/ICP-7/Documents/Output.png)
+
+Write a function to switch LED lights from green to yellow to red.
+![](https://raw.githubusercontent.com/sflcoder/IoT/master/ICP-7/Documents/Toggle%20output%20on%20input.png) 
 Use a switch and the function node to control the Arduino. 
 Circuit Diagrams
 
