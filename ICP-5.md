@@ -11,16 +11,18 @@ Create credentials for openweather map.
 Create credentials for twitter.
 
 Fetch weather data using openweather map API and extract the weather details by function node.
+![](https://github.com/sflcoder/IoT/raw/master/ICP-5/Documents/WeatherToString.png)
 
 
 post weather details on twitter using twitter node. 
-
+![](https://github.com/sflcoder/IoT/raw/master/ICP-5/Documents/Twitter.png)
 send weather details through email using email node. 
-
+![](https://github.com/sflcoder/IoT/raw/master/ICP-5/Documents/Email.png)
 ### Flow Diagram
-
+![](https://github.com/sflcoder/IoT/raw/master/ICP-5/Documents/Flow%20Diagram.png)
 
 Video
+
 https://youtu.be/6vk2YFctM_4
 
 ### Parameters
@@ -29,8 +31,8 @@ var weather = msg.payload.description;
 msg.payload = weather;
 
 ### Evaluation & Discussion
-We spend most our our time to apply credentials for openweather map and twitter web service.
-The Node_RED is a user friendly tool for IoT Developing. With it we can focus on the logic of your workflow.
+We spend most of our time to apply credentials for an open weather map and twitter web service.
+The Node_RED is a user-friendly tool for IoT Developing. With it, we can focus on the logic of your workflow.
 
 ### Conclusion
 we are able to Extract weather details from the response, and then post weather details on twitter and send weather details via email.
