@@ -1,7 +1,10 @@
 **PARTS DONE -
 Mikaela: Wiki, Raspberry Pi, Building Tensorflow model
+
 Dawn: Image Identification, Android Studio App with tensorflow
-Abdullah:
+
+Abdullah: Tensorflow implementation on Android studio
+
 Osama:
 
 ICP 2.1
@@ -37,11 +40,15 @@ downloaded pip, virtualenv, and tensorflow onto python
 
 -identified some objects   
 
-![](https://github.com/md56n/IoT/raw/master/2ICP%201/Documentation/lamp.png)
+![](https://github.com/Abdullah-otb/IOT/blob/master/ICP-2.1/Documentation/InkedScreenshot_20191117-211828_LI.jpg)
 
-![](https://github.com/md56n/IoT/raw/master/2ICP%201/Documentation/laptop.png)
+![](https://github.com/Abdullah-otb/IOT/blob/master/ICP-2.1/Documentation/Screenshot_20191117-211844.png)
 
-![](https://github.com/md56n/IoT/raw/master/2ICP%201/Documentation/pillbottle.png)
+![](https://github.com/Abdullah-otb/IOT/blob/master/ICP-2.1/Documentation/Screenshot_20191117-212030.png)
+
+![](https://github.com/Abdullah-otb/IOT/blob/master/ICP-2.1/Documentation/Screenshot_20191117-212045.png)
+
+
 
 ## Evaluation & Discussion: 
 
