@@ -16,6 +16,7 @@ Develop the program on Pycharm IDE and port it to Raspberry Pi.
 
 ![](https://github.com/oalhaiki/IOT-Robotics/raw/master/Lab2/SourceCode/Code.png)
  
+![](https://github.com/oalhaiki/IOT-Robotics/raw/master/Lab2/SourceCode/Output.png)
 
 ## Conclusion:
 Built the program using Pycharm, Pyaudio and Speech_Recognition libraries to detect keywords from a live streamed audio and displays the words detected and how many times the targeted keyword was repeated.
