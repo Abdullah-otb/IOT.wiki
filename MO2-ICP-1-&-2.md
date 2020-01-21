@@ -30,6 +30,7 @@ downloaded pip, virtualenv, and tensorflow onto python
 
 ![](https://github.com/Abdullah-otb/IOT/blob/master/MO2%20ICP2/Annotation%202020-01-19%20185124.png?raw=true)
 
+![](https://github.com/Abdullah-otb/IOT/blob/master/MO2%20ICP2/Annotation%202020-01-19%20185254.png?raw=true)
 
 -identified some objects   
 
