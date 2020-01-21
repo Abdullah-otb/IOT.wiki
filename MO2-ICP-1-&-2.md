@@ -45,7 +45,5 @@ downloaded pip, virtualenv, and tensorflow onto python
 
 
 ## Evaluation & Discussion: 
+I have displayed some objects using tensorflow to help develop machine learning. Some files weren't accessible therefore wasn't easy to complete the entire task.
 
-Much time was spent trying to get our raspberry pi to work. Also ran into issues while trying to install tensorflow on our machines. It was difficult to find good sources to work with, as even in the tutorial, many links were old and no longer worked, and the code was out of date as well.
-
-Conclusion: We were not able to complete the audio detection goals of this ICP.
