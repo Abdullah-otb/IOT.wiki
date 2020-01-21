@@ -7,10 +7,8 @@ Allow the user to prompt keywords.
 Enable live audio stream from a microphone to speech detection.
 
 ## Approches/Methods:
-To complete this task, python libraries were used. Which enabled building the application on Pycharm and then port it to the raspberry pi. After installing the python libraries we ran the code through Thonny IDE. Developing the program was made simple when using Speech_Recognition and Pyaudio libraries.
+To finish this task, I need to use python libraries which helps structure the application on Pycharm and afterward port it to the raspberry pi. Subsequent to introducing the python libraries we ran the code through IDE. Building up the program was made straightforward when utilizing Speech_Recognition and Pyaudio libraries.
 
-## Workflow:
-Develop the program on Pycharm IDE and port it to Raspberry Pi.
 
 ## Evaluation:
 
@@ -19,4 +17,4 @@ Develop the program on Pycharm IDE and port it to Raspberry Pi.
 ![](https://github.com/Abdullah-otb/IOT/blob/master/Lab-2/Lab2.JPG?raw=true)
 
 ## Conclusion:
-Built the program using Pycharm, Pyaudio and Speech_Recognition libraries to detect keywords from a live streamed audio and displays the words detected and how many times the targeted keyword was repeated.
+To sum up, all I did was using Pycharm, Pyaudio and Speech_Recognition libraries in order to find detected keywords from the audio as well as display them along with the number of times they were repeated.
