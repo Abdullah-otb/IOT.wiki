@@ -19,6 +19,7 @@ Write a function to switch LED lights from green to yellow to red.
 ![](https://github.com/Abdullah-otb/IOT/blob/master/make-up%20Github%20file/ICP7/file%20(2).png?raw=true)
 Circuit Diagrams
 
+![](https://github.com/Abdullah-otb/IOT/blob/master/make-up%20Github%20file/ICP7/file%20(3).png?raw=true)
 
 ## Videos
 Celsius to Fahrenheit
