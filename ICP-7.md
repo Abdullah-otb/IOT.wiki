@@ -21,14 +21,6 @@ Circuit Diagrams
 
 ![](https://github.com/Abdullah-otb/IOT/blob/master/make-up%20Github%20file/ICP7/file%20(3).png?raw=true)
 
-## Videos
-Celsius to Fahrenheit
-
-https://youtu.be/JE8ve_P4wfw
-
-Traffic signals
-
-https://youtu.be/CXVhB6wqZX0
 
 
 ## Evaluation & Discussion
