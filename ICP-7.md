@@ -9,7 +9,8 @@ Write a function that converts Celsius temperature to Fahrenheit.
 ![](https://github.com/Abdullah-otb/IOT/blob/master/make-up%20Github%20file/ICP7/file%20(4).png?raw=true)
 
 Connect the temperature converter node to openweathermap for current temperatures.
-![](https://raw.githubusercontent.com/sflcoder/IoT/master/ICP-7/Documents/FlowDiagram.png)  
+
+![](https://github.com/Abdullah-otb/IOT/blob/master/make-up%20Github%20file/ICP7/file%20(1).png?raw=true)
 
 ![](https://raw.githubusercontent.com/sflcoder/IoT/master/ICP-7/Documents/Output.png)
 
