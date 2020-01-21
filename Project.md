@@ -13,6 +13,10 @@ Here is the workflow presented on Nod-Red before deployment.
 
 After it has been deployed.
 
+![](https://github.com/Abdullah-otb/IOT/blob/master/proj%20flow2.jpg?raw=true)
+
+## Circuit Setup
+
 
 
 
