@@ -30,11 +30,9 @@ Traffic signals
 
 https://youtu.be/CXVhB6wqZX0
 
-## Parameters
-We set the pin number and COM number on Arduino output node to control LED.
 
 ## Evaluation & Discussion
-Most of our time was spent figuring out how to write the traffic light code and how to upload the code to the Node RED website.
+There was initially a bit of challenge when trying to convert the temp using Nod-Red, afterward I managed to do it after intense search
 
 ## Conclusion
-We were able to make a temperature converter and a flow to control LED lights.
+Overall it wasn't an easy task to do, though it was rich of knowledge.
