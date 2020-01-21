@@ -14,6 +14,8 @@ Develop the program on Pycharm IDE and port it to Raspberry Pi.
 
 ## Evaluation:
 
+![](https://github.com/Abdullah-otb/IOT/blob/master/Lab-2/Lab2_code.JPG?raw=true)
+
 ![](https://github.com/Abdullah-otb/IOT/blob/master/Lab-2/Lab2.JPG?raw=true)
 
 ## Conclusion:
