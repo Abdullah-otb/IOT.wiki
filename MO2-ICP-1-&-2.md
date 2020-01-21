@@ -1,11 +1,7 @@
-**PARTS DONE -
-Mikaela: Wiki, Raspberry Pi, Building Tensorflow model
-
-Dawn: Image Identification, Android Studio App with tensorflow
 
 Abdullah: Tensorflow implementation on Android studio
 
-Osama:
+
 
 ICP 2.1
 
@@ -28,15 +24,12 @@ The goal is to use tensorflow to create an android app that will
 
 downloaded pip, virtualenv, and tensorflow onto python 
 
-![](https://github.com/M1K43L4/IoT-Robotics/raw/master/ICP-2.1/Documentation/show_version.png)
+
 
 -created the tensorflow model 
 
-![](https://github.com/M1K43L4/IoT-Robotics/raw/master/ICP-2.1/Documentation/model.png)
+![](https://github.com/Abdullah-otb/IOT/blob/master/MO2%20ICP2/Annotation%202020-01-19%20185124.png?raw=true)
 
--began work on the app 
-
-![](https://github.com/M1K43L4/IoT-Robotics/raw/master/ICP-2.1/Documentation/tensorflow_android.png)
 
 -identified some objects   
 
