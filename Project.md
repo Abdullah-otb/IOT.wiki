@@ -26,5 +26,5 @@ https://youtu.be/PtL7W1at8z0
 
 
 ## Conclusion
-
+Eventually after building up this project, I have realized that IOT can be fun and super useful for automation and affordable creative projects even though mine was pretty simple. However, for me it is not I have actually developed a lot of skills through this experience.Thank you for your support and effort throughout the semester.
 
